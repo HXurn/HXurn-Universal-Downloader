@@ -1,0 +1,18 @@
+*.backup*
+*.save*
+*.tmp*
+*before-*
+__pycache__/
+*.pyc
+
+# Third-party FIGlet fonts: licensing review pending
+tools/ASCIIBanner/fonts/
+
+# Local backups
+*.backup
+*.backup-*
+*.before-*
+*.save
+
+# Nested Git metadata
+tools/ASCIIBanner/fonts/.git/
